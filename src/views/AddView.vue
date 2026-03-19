@@ -22,7 +22,7 @@ const submitForm = async () => {
     status.message = ""; // เคลียร์ข้อความเก่า
 
     try {
-        const response = await axios.post("http://localhost:5678/webhook/data", data);
+        const response = await axios.post("http://localhost:5678/webhook-test/data", data);
         console.log("Success:", response.data);
 
         // แจ้งเตือนเมื่อสำเร็จ
@@ -79,14 +79,14 @@ const submitForm = async () => {
                                         <span class="input-group-text bg-light border-end-0"><i
                                                 class="bi bi-person text-muted"></i></span>
                                         <input type="text" id="fname" class="form-control border-start-0 ps-0"
-                                            v-model="data.fname" placeholder="สมภพ" required>
+                                            v-model="data.fname" placeholder="ขื่อ" required>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
                                     <label for="lname" class="form-label fw-semibold text-secondary small">นามสกุล <span
                                             class="text-danger">*</span></label>
                                     <input type="text" id="lname" class="form-control" v-model="data.lname"
-                                        placeholder="เอี่ยมสมบัติ" required>
+                                        placeholder="นามสกุล" required>
                                 </div>
                             </div>
 
@@ -97,7 +97,7 @@ const submitForm = async () => {
                                     <span class="input-group-text bg-light border-end-0"><i
                                             class="bi bi-envelope text-muted"></i></span>
                                     <input type="email" id="email" class="form-control border-start-0 ps-0"
-                                        v-model="data.email" placeholder="sompop@riiixch.com" required>
+                                        v-model="data.email" placeholder="อีเมล" required>
                                 </div>
                             </div>
 
@@ -108,7 +108,7 @@ const submitForm = async () => {
                                     <span class="input-group-text bg-light border-end-0"><i
                                             class="bi bi-telephone text-muted"></i></span>
                                     <input type="tel" id="phone" class="form-control border-start-0 ps-0"
-                                        v-model="data.phone" placeholder="0956451925">
+                                        v-model="data.phone" placeholder="เบอร์โทรศัพท์">
                                 </div>
                             </div>
 
